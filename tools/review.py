@@ -11,7 +11,7 @@ import sys
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "v1.0.0"
+VERSION = "v1.0.1"
 SAMPLES = {"inbox": "expected.json", "holdout": "holdout-expected.json"}
 PHASES = ("scope", "baseline_review", "content_review", "plan", "self_check")
 
